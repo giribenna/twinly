@@ -19,6 +19,10 @@ Open **https://giribenna.github.io/twinly/** in desktop **Chrome** or **Microsof
 - Firefox and Safari can't open whole folders for a website, so they aren't supported.
 - Removed files go to a hidden `.TwinlyBin` folder inside each scanned folder and can be restored from History for 30 days.
 
+## Like it?
+
+Twinly is free and made for fun. If it tidied up your photos, you can buy me a coffee from the button at the bottom of the sidebar in the browser version (UPI: `giribenna1@axl`).
+
 ## Install the desktop app
 
 Download `Twinly-Setup-x.y.z.exe` from [Releases](../../releases) and run it. It installs per-user, no admin rights needed.

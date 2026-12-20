@@ -28,7 +28,7 @@ cp(path.join(root, 'node_modules/libheif-js/LICENSE'), path.join(out, 'vendor/li
 let html = fs.readFileSync(path.join(root, 'src/ui/index.html'), 'utf8');
 html = html.replace(/<meta http-equiv="Content-Security-Policy"[^>]*>\n/, '')
   .replace('<title>Twinly</title>', '<title>Twinly — find duplicate photos and files</title>\n<meta name="description" content="Find duplicate and look-alike photos, sort photos into categories and tidy them into one library. Runs in your browser; files never leave your computer.">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<link rel="icon" href="icon.png">')
-  .replace('<script src="app.js"></script>', '<script src="tw-web.js"></script>\n<script src="boot-web.js"></script>\n<script src="app.js"></script>');
+  .replace('<script src="app.js"></script>', '<script src="tw-web.js"></script>\n<script src="boot-web.js"></script>\n<script src="app.js"></script>\n<script src="coffee.js" defer></script>');
 fs.writeFileSync(path.join(out, 'index.html'), html);
 fs.writeFileSync(path.join(out, '.nojekyll'), '');
 console.log('Built', out);
